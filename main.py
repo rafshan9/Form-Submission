@@ -25,7 +25,7 @@ def contact():
                 connection.login(user=EMAIL, password=PASSWORD)
                 connection.sendmail(
                     from_addr = EMAIL,
-                    to_addrs="TYPE SENDER'S EMAIL ADDRESS HERE",
+                    to_addrs="INSERT RECIPIENT EMAIL",
                     msg=email_message,
                 )
             print("Successfully sent email!")
